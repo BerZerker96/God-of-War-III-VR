@@ -18,6 +18,9 @@
 > Install it first and make sure the game runs flat.
 
 ---
+<img width="5104" height="2658" alt="gow3" src="https://github.com/user-attachments/assets/824fd59b-30d3-4a65-b1af-b207f22e2481" />
+
+
 
 ## 🔱 Features
 
@@ -79,6 +82,7 @@ You can rebind any of these, or add more, on the VR panel's **Hotkeys** tab.
 A quick click of `R3` or tap of `D-pad ↓` still goes to the game. Only a hold triggers the mod.
 
 ### In the over-the-shoulder and first-person cameras
+
 
 | Input | Action |
 |---|---|
