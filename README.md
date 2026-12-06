@@ -17,6 +17,9 @@
 > [**SpartanPort windows-v3.2.1-issue1422-test1**](https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.2.1-issue1422-test1).
 > Install it first and make sure the game runs flat.
 
+
+⚠️⚠️⚠️⚠️⚠️⚠️Made for game version CUSA01623 v01.02**⚠️⚠️⚠️⚠️⚠️
+        🚫🚫🚫🚫turn off TAA and Multi sampiling🚫🚫🚫🚫🚫
 ---
 <img width="5104" height="2658" alt="gow3" src="https://github.com/user-attachments/assets/824fd59b-30d3-4a65-b1af-b207f22e2481" />
 
