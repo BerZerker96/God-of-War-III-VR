@@ -19,7 +19,9 @@
 
 
 ⚠️⚠️⚠️⚠️⚠️⚠️Made for game version CUSA01623 v01.02⚠️⚠️⚠️⚠️⚠️
+      
         🚫🚫🚫🚫turn off TAA and Multi sampiling🚫🚫🚫🚫🚫
+        ⚠️⚠️Set render resloution in the Performance tab to 4k to fix memory allocation ⚠️⚠️
 ---
 <img width="5104" height="2658" alt="gow3" src="https://github.com/user-attachments/assets/824fd59b-30d3-4a65-b1af-b207f22e2481" />
 
@@ -54,8 +56,8 @@
 3. **In SpartanPort's launcher:**
    - Set **Performance → GPU data → Game multisampling** to **Off**.
    - Set **Frame limit** to **Unlimited**.
-   - Leave **Render resolution** at 1920 x 1080. The mod sets your headset's resolution itself.
-   - Delete `user\cache` once after each GOW3VR update.
+   -   ⚠️⚠️Set render resloution in the Performance tab to 4k to fix memory allocation ⚠️⚠️
+   -   - Delete `user\cache` once after each GOW3VR update.
 4. **Play.** Start your VR software first, then SpartanPort. The first start builds the shaders once.
 
 **Check it works:** `bin\GOW3VR\gow3vr.log` should say `native stereo: on`.
