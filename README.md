@@ -13,8 +13,6 @@
 </div>
 
 > [!IMPORTANT]
-> **Made for this SpartanPort build:**
-> [**SpartanPort windows-v3.2.1-issue1422-test1**](https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.2.1-issue1422-test1).
 > Install it first and make sure the game runs flat.
 
 
